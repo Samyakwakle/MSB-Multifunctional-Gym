@@ -1,0 +1,217 @@
+{
+  "zones": [
+    {
+      "id": "strength-olympic",
+      "title": "Strength & Olympic Lifting Zone",
+      "tag": "Free Weights & Platforms",
+      "description": "Dedicated lifting platform, calibrated bumper plates, Olympic barbells, and a full hex dumbbell rack with full-length wall mirrors.",
+      "image": "assets/images/msb-strength-olympic-lifting-zone-logo.webp",
+      "width": 680,
+      "height": 382,
+      "orientation": "landscape",
+      "objectPosition": "center center",
+      "alt": "Strength and Olympic lifting zone at MSB Multifunctional Gym with bumper plates, dumbbell rack, and MSB wall logo"
+    },
+    {
+      "id": "main-cardio-turf",
+      "title": "Main Turf & Machine Floor",
+      "tag": "Cardio & Strength",
+      "description": "Expansive workout floor featuring a green sprint turf lane, row of treadmills, selectorized strength machines, and overhead sound system.",
+      "image": "assets/images/msb-main-gym-floor-turf-cardio.webp",
+      "width": 680,
+      "height": 382,
+      "orientation": "landscape",
+      "objectPosition": "center center",
+      "alt": "Main gym floor at MSB Multifunctional Gym showing green turf strip, treadmills, and weight machines"
+    },
+    {
+      "id": "crossfit-rig",
+      "title": "CrossFit & Combat Rig",
+      "tag": "CrossFit & Kickboxing",
+      "description": "Heavy-duty yellow and black functional rig equipped with a USI heavy punching bag, kettlebells, and suspension straps for high-intensity sessions.",
+      "image": "assets/images/msb-crossfit-rig-punching-bag-mural.webp",
+      "width": 680,
+      "height": 382,
+      "orientation": "landscape",
+      "objectPosition": "center center",
+      "alt": "Yellow and black CrossFit rig with USI punching bag, kettlebells, and wall mural at MSB Multifunctional Gym"
+    },
+    {
+      "id": "airbikes-benches",
+      "title": "Air Bikes & Bench Station",
+      "tag": "Conditioning & Free Weights",
+      "description": "XEBEX air bikes, elliptical trainers, adjustable incline and flat benches, and natural daylight windows with air conditioning.",
+      "image": "assets/images/msb-cardio-airbikes-free-weights-zone.webp",
+      "width": 680,
+      "height": 510,
+      "orientation": "landscape",
+      "objectPosition": "center center",
+      "alt": "Cardio air bikes, elliptical, incline benches, and dumbbell rack in the sunlit zone at MSB Multifunctional Gym"
+    },
+    {
+      "id": "functional-corner",
+      "title": "Functional Conditioning Corner",
+      "tag": "Circuit & Agility",
+      "description": "Equipped with a tractor tire for flips, plyometric boxes, rebounder trampoline, wall ladder, and kettlebells for circuit and Tabata workouts.",
+      "image": "assets/images/msb-functional-training-tire-kettlebells.webp",
+      "width": 680,
+      "height": 382,
+      "orientation": "landscape",
+      "objectPosition": "center center",
+      "alt": "Functional training corner with tractor tire, plyo boxes, trampoline, and CrossFit rig at MSB Multifunctional Gym"
+    }
+  ],
+  "programs": [
+    {
+      "category": "Strength & Conditioning",
+      "icon": "dumbbell",
+      "items": [
+        "Weight training",
+        "Strength training",
+        "Cardio",
+        "CrossFit",
+        "Circuit training",
+        "Abs training"
+      ]
+    },
+    {
+      "category": "High-Energy Group Classes",
+      "icon": "flame",
+      "items": [
+        "Zumba",
+        "HIIT",
+        "Tabata",
+        "Kickboxing",
+        "Aerobics",
+        "Dance"
+      ]
+    },
+    {
+      "category": "Mind, Mobility & Coaching",
+      "icon": "heart-pulse",
+      "items": [
+        "Yoga",
+        "Power Yoga",
+        "Personal training",
+        "Nutrition counseling"
+      ]
+    },
+    {
+      "category": "Community & Outdoor Events",
+      "icon": "compass",
+      "items": [
+        "Outdoor treks",
+        "Box cricket"
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "label": "8,000 sq. ft. floor area",
+      "detail": "Spacious training layout spread across two floors",
+      "icon": "maximize"
+    },
+    {
+      "label": "Air conditioning",
+      "detail": "Air-conditioned floor with wall-mounted fans",
+      "icon": "wind"
+    },
+    {
+      "label": "Music system",
+      "detail": "Mounted speakers to keep workout energy high",
+      "icon": "music"
+    },
+    {
+      "label": "Restrooms",
+      "detail": "On-site restroom facilities for members",
+      "icon": "door"
+    },
+    {
+      "label": "Google Pay & NFC payments",
+      "detail": "Convenient contactless & digital fee payments",
+      "icon": "smartphone"
+    }
+  ],
+  "whyTrainHere": [
+    {
+      "title": "Supportive Trainers & Staff",
+      "description": "Members highlight helpful, approachable trainers and cooperative staff who create an encouraging environment for beginners and regular lifters alike.",
+      "icon": "users"
+    },
+    {
+      "title": "Spacious, Clean Training Floor",
+      "description": "Across 8,000 sq. ft. and two floors, reviewers appreciate the roomy layout, clean equipment, and welcoming workout atmosphere.",
+      "icon": "sparkles"
+    },
+    {
+      "title": "Diverse Equipment & Group Classes",
+      "description": "From strength machines and CrossFit gear to Zumba, Yoga, Aerobics, and Kickboxing, members value having multiple training styles under one roof.",
+      "icon": "layers"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "assets/images/msb-strength-olympic-lifting-zone-logo.webp",
+      "width": 680,
+      "height": 382,
+      "orientation": "landscape",
+      "objectPosition": "center center",
+      "caption": "Olympic lifting platform, bumper plates & MSB wall logo",
+      "alt": "Strength and Olympic lifting zone with bumper plates, dumbbell rack, and MSB Multifunctional Gym logo"
+    },
+    {
+      "src": "assets/images/msb-dumbbell-rack-closeup.webp",
+      "width": 287,
+      "height": 510,
+      "orientation": "portrait",
+      "objectPosition": "center center",
+      "caption": "Multi-tier dumbbell rack for progressive strength training",
+      "alt": "Close-up of multi-tier dumbbell rack at MSB Multifunctional Gym"
+    },
+    {
+      "src": "assets/images/msb-main-gym-floor-turf-cardio.webp",
+      "width": 680,
+      "height": 382,
+      "orientation": "landscape",
+      "objectPosition": "center center",
+      "caption": "Main gym floor with green turf lane, treadmills & machines",
+      "alt": "Wide view of MSB Multifunctional Gym main floor with green turf track, treadmills, and strength machines"
+    },
+    {
+      "src": "assets/images/msb-heavy-bag-rig-portrait.webp",
+      "width": 287,
+      "height": 510,
+      "orientation": "portrait",
+      "objectPosition": "center center",
+      "caption": "Heavy punching bag & CrossFit rig station",
+      "alt": "Portrait view of USI heavy punching bag hanging on yellow and black CrossFit rig"
+    },
+    {
+      "src": "assets/images/msb-cardio-airbikes-free-weights-zone.webp",
+      "width": 680,
+      "height": 510,
+      "orientation": "landscape",
+      "objectPosition": "center center",
+      "caption": "XEBEX air bikes, benches & free-weight area",
+      "alt": "Cardio air bikes, elliptical, adjustable benches, and mirrors at MSB Multifunctional Gym"
+    },
+    {
+      "src": "assets/images/msb-crossfit-rig-punching-bag-mural.webp",
+      "width": 680,
+      "height": 382,
+      "orientation": "landscape",
+      "objectPosition": "center center",
+      "caption": "CrossFit & kickboxing station with kettlebells",
+      "alt": "CrossFit rig with punching bag, kettlebells, and Evolution wall mural"
+    },
+    {
+      "src": "assets/images/msb-functional-training-tire-kettlebells.webp",
+      "width": 680,
+      "height": 382,
+      "orientation": "landscape",
+      "objectPosition": "center center",
+      "caption": "Functional zone with tractor tire, plyo boxes & trampoline",
+      "alt": "Functional training area featuring tractor tire, plyometric boxes, rebounder trampoline, and rig"
+    }
+  ]
+}
